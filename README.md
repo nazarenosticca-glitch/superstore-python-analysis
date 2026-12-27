@@ -1,8 +1,8 @@
-# Superstore Sales & Profitability Analysis
+# Superstore sales & profitability analysis
 
-## Project Overview
+## Project overview
 
-This project analyzes sales and profitability data from a retail Superstore using Python
+This project analyzes sales and profitability data from a retail superstore using python
 
 The goal is to explore business performance, identify trends, and understand which categories, regions, and customer segments generate the most profit
 
@@ -10,7 +10,7 @@ The project includes data cleaning, exploratory data analysis, and an interactiv
 
 ## Dataset
 
-The dataset was downloaded from Kaggle
+The dataset was downloaded from kaggle
 
 - **Name:** Superstore Dataset
 - **Author:** Vivek468
@@ -18,7 +18,7 @@ The dataset was downloaded from Kaggle
 - **Records:** 9,994
 - **Columns:** 21
 
-## Tools Used
+## Tools used
 
 - Python
 - Pandas
@@ -27,30 +27,30 @@ The dataset was downloaded from Kaggle
 - Jupyter Notebook
 - VS Code
 
-## Project Steps
+## Project steps
 
-**Data Cleaning**
+**Data cleaning**
 
 The original dataset was checked and prepared for analysis. Dates and data types were corrected, and the cleaned dataset was saved separately
 
-**Exploratory Data Analysis**
+**Exploratory data analysis**
 
 I explored sales and profitability across product categories, regions, customer segments, and time periods. I also analyzed the relationship between discounts and profit
 
-**Interactive Dashboard**
+**Interactive dashboard**
 
 I created a dashboard using Streamlit and Plotly, with interactive filters and charts to explore business performance
 
 ## Key Findings
 
 - Technology generated the highest sales and profit among product categories
-- Furniture had a much lower profit margin (2.49%) than Technology (17.40%) and Office Supplies (17.04%)
-- The West region generated the highest sales and profit
-- Home Office had the highest profit margin among customer segments (14.03%)
+- Furniture had a much lower profit margin (2.49%) than technology (17.40%) and office supplies (17.04%)
+- The west region generated the highest sales and profit
+- Home office had the highest profit margin among customer segments (14.03%)
 - Higher discount levels were associated with lower profitability. Negative total profit started appearing at the 30% discount level
 - Higher sales do not always mean higher profitability
 
-## How to Run
+## How to run
 
 Install the required libraries:
 
